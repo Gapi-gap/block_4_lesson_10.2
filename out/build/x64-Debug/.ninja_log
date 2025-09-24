@@ -1,0 +1,12 @@
+# ninja log v6
+53	1000	7804407794399341	CMakeFiles/main.dir/Triangles.cpp.obj	788b0d1b1122061d
+25	1025	7804407794126927	CMakeFiles/main.dir/Quadrilateral.cpp.obj	e763f69a777b6e11
+48	1049	7804407794356504	CMakeFiles/main.dir/Square.cpp.obj	e7a4396b7e58d303
+36	1066	7804407794243987	CMakeFiles/main.dir/Rhombus.cpp.obj	d7ecb2b2e9c55c89
+5	1093	7804407793926789	CMakeFiles/main.dir/main.cpp.obj	9bbc0249896a2736
+20	1108	7804407794074809	CMakeFiles/main.dir/Parallelogram.cpp.obj	507dadc4a750266b
+41	1150	7804407794294126	CMakeFiles/main.dir/RightTriangle.cpp.obj	bdc1376d397ec7e2
+11	1163	7804407793986820	CMakeFiles/main.dir/EquilateralTriangle.cpp.obj	65af06cbe732b27f
+30	1213	7804407794175177	CMakeFiles/main.dir/Rectangle.cpp.obj	1d4c1d3b2ef3be53
+16	1243	7804407794030385	CMakeFiles/main.dir/IsoscelesTriangle.cpp.obj	4a61349065c2b545
+1243	1711	7804407806315986	main.exe	c93d9f6066181b1
